@@ -1,0 +1,60 @@
+.header{
+    display: block;
+    background-color: lightgray;
+    padding: 10px;
+    text-align: center;
+
+}
+.header span{
+    display: inline;
+    color:red;
+}
+.inline-block-menu {
+    list-style: none;
+    padding-left: 0;
+    margin-left: 0;
+    
+}
+.inline-block-menu ul{
+    padding-left:0;
+    margin-left: 0;
+}
+.inline-block-menu li{
+    display: inline-block;
+    margin-right: 0px;
+}
+.inline-block-menu a{
+    display: inline-block;
+    text-decoration: none;
+    padding: 8px 5px;
+    margin-right: 5px;
+    color: black;
+    background-color: lightblue;
+}
+.float-menu {
+    list-style: none;
+    padding-left: 0;
+    margin-left: 0;
+    
+}
+.float-menu ul{
+    padding-left: 0;
+    margin-left:0;
+}
+.float-menu li{
+    list-style: none;
+    float: left;
+    margin-right: 0px;
+
+}
+.float-menu a{
+    display: inline-block;
+    text-decoration: none;
+    padding: 8px 5px;
+    margin-right: 5px;
+    color: black;
+    background-color: lightgreen;
+}
+.clear{
+     clear: both;  /*To avoid overlapping */
+}
