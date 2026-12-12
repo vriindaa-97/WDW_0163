@@ -1,0 +1,68 @@
+*{
+    background-color: azure;
+    display:flexbox;
+    justify-content:center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+
+}
+.heading{
+    color: rgb(255, 255, 255);
+    background-color: black;
+    text-align: center;
+    padding: 10px;
+    margin:0;
+}
+.product-box{
+    width: 300px;              /* Sets the width of the box */
+    height: auto;
+    border: 0.5px solid #807d7d;     /* Creates the visible box outline */
+    border-radius: 4px;
+    padding: 10px;              /* Adds space inside the box */
+    font-family: sans-serif;
+    margin: 20px auto;
+    background-color: rgb(248, 247, 247);
+    overflow: hidden;
+    
+}
+.picture{
+    width: 100%;                /* Makes the image fit the box width */
+    height: 150px;               /* Keeps the image proportions intact */
+    border: 0.5px solid #807d7d;     /* Creates the visible box outline */
+    object-fit: cover;
+}
+.item-name{
+    font-weight: bold;
+    font-size: 20px;
+    background-color: rgb(248, 247, 247);
+
+}
+.properties{
+    color:darkgray;
+    font-size:12px;
+    background-color: rgb(248, 247, 247);
+
+}
+.price{
+    color:darkgreen;
+    font-weight: bolder;
+    background-color: rgb(248, 247, 247);
+
+}
+.price span{
+    color:darkgray;
+    font-weight:lighter;
+    text-decoration:line-through ;
+    background-color: rgb(248, 247, 247);
+
+}
+.custom-btn{
+    width: 100%;
+    background-color: #007bff; /* Button color */
+    color: white;              /* Text color */
+    padding: 12px 24px;        /* Size and inner spacing */
+    border: none;              /* Removes default browser border */
+    border-radius: 8px;        /* Rounds the corners */
+    cursor: pointer;           /* Shows hand icon on hover */
+    transition: background-color 0.3s ease; /* Smooth color fade */
+}
