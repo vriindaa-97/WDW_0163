@@ -1,0 +1,85 @@
+body{
+    font-family: Arial;
+    background-color: rgb(216, 215, 213);
+    margin: 20px;
+}
+
+.container {
+    width: 650px;
+    background-color: white;
+    margin: auto;
+    padding: 20px;
+    border-top: 4px solid brown;
+}
+
+h1 {
+    text-align: center;
+    color: brown;
+}
+
+fieldset {
+    border: 1px solid gray;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    color: black;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    width: 50%;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.book-btn {
+    background-color: brown;
+    color: white;
+}
+
+.reset-btn {
+    background-color: lightgray;
+    color: black;
+}
+
+#result {
+    text-align: center;
+    margin-top: 15px;
+}
